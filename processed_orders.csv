@@ -1,0 +1,4 @@
+price,status,product,order_id,quantity,total_amount,customer_name
+55000,Completed,Laptop,101,1,55000,Arun
+500,Completed,Mouse,102,2,1000,Meena
+12000,Completed,Monitor,104,1,12000,Divya

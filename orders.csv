@@ -1,0 +1,7 @@
+order_id,customer_name,product,quantity,price,status
+101,Arun,Laptop,1,55000,Completed
+102,Meena,Mouse,2,500,Completed
+103,Kumar,Keyboard,1,1200,Pending
+104,Divya,Monitor,1,12000,Completed
+105,Ravi,Headphones,2,1500,Cancelled
+106,Sri,Webcam,1,2500,Pending
