@@ -81,3 +81,7 @@ docker compose up -d
 ## Conclusion
 
 This project demonstrates an end-to-end data engineering workflow, including data extraction, transformation, orchestration, streaming, and database loading.
+
+## Project Demo
+
+🎙️ Voice Explanation: [Watch / Listen to Project Explanation](https://drive.google.com/file/d/1x1SVbaepkIVmax3AuSPLPKgYmhnenvYu/view?usp=sharing)
